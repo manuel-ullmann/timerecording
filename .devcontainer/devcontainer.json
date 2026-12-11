@@ -1,0 +1,8 @@
+{
+  "name": "Timerecording",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}"
+}
